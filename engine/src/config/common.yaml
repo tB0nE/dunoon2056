@@ -1,0 +1,49 @@
+baseAssetsPath: ''
+baseDataPath: data/
+dialogPanel:
+  allowHistoryToggling: true
+  animateText: true
+  bottomOffset: 50
+  height: 200
+  hideDuringTransition: true
+  historyLength: 200
+  overlayMode: true
+  rightOffset: 100
+  showAfterScriptEnd: false
+  textSpeed: 30
+  timeBetweenLines: 100
+  width: 475
+gameTitle: Dunoon 2056
+graphics:
+  allowFullscreen: true
+hudStats: {}
+images: {}
+input:
+  showBottomLegend: true
+  showPromptsOnGamepad: true
+  showPromptsOnKeyboard: true
+interactionTags:
+  default:
+    onlyInteractOutsideOfScripts: true
+layout:
+  backgrounds:
+    height: 720
+    width: 1280
+  dialogBottomPadding: 70
+  mobileDialogHeightPercentage: 60
+  portraits:
+    height: 100
+    width: 100
+  verticalLayoutThreshold: 600
+menuButtons:
+  new-game:
+    text: Start a new game
+notifications:
+  alsoPrintInDialogue: true
+  timeOnScreen: 2.5
+saveFileName: dunoon_save
+saves:
+  allowManualSave: true
+  mode: manual
+  runOnReload: main
+  slots: 10

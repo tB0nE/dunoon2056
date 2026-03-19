@@ -1,0 +1,88 @@
+---
+buttons:
+  buttonName:
+    action: main
+    enabled: true
+    position:
+      left: 0
+      top: 0
+    text: Button
+  button_abandoned_lot:
+    action: location_abandoned_lot
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 350
+      top: 400
+    text: Abandoned Lot
+  button_beach:
+    action: location_beach
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 300
+      top: 450
+    text: Beach
+  button_clinic:
+    action: location_clinic
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 650
+      top: 350
+    text: Clinic
+  button_home_shack:
+    action: location_home_shack
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 400
+      top: 300
+    text: Home Shack
+  button_mama_nomi:
+    action: location_mama_nomi
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 500
+      top: 350
+    text: Mama Nomi's Place
+  button_market:
+    action: location_market
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 550
+      top: 400
+    text: Market
+  button_net_cafe:
+    action: location_net_cafe
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 450
+      top: 250
+    text: Net Cafe
+  button_silas:
+    action: main
+    enabled: true
+    position:
+      left: 0
+      top: 0
+    text: Button
+  button_tango:
+    action: location_tango
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 600
+      top: 300
+    text: Tango's Repair Shop
+  button_wine_farm:
+    action: location_wine_farm
+    cssClass: location-button
+    enabled: true
+    position:
+      left: 700
+      top: 250
+    text: Wine Farm

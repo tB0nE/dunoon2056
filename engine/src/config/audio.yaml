@@ -1,0 +1,65 @@
+---
+audio:
+  ambient_dunoon:
+    path: audio/placeholder.mp3
+  clothing:
+    path: audio/placeholder.mp3
+  deep_dive:
+    path: audio/placeholder.mp3
+  door_creak:
+    path: audio/placeholder.mp3
+  dunoon_ambient:
+    path: audio/placeholder.mp3
+  glitch_heavy:
+    path: audio/placeholder.mp3
+  hack_fail:
+    path: audio/placeholder.mp3
+  hack_success:
+    path: audio/placeholder.mp3
+  if:
+    path: audio/placeholder.mp3
+  play:
+    path: audio/placeholder.mp3
+  run:
+    path: audio/placeholder.mp3
+  sleep:
+    path: audio/placeholder.mp3
+  static_burst:
+    path: audio/placeholder.mp3
+audioTriggers: {}
+files:
+  amb_township:
+    src: audio/placeholder.mp3
+  amb_township_day:
+    src: audio/placeholder.mp3
+  ambient_dunoon:
+    src: audio/placeholder.mp3
+  clothing:
+    src: audio/placeholder.mp3
+  deep_dive:
+    src: audio/placeholder.mp3
+  door_creak:
+    src: audio/placeholder.mp3
+  dunoon_ambient:
+    src: audio/placeholder.mp3
+  glitch_heavy:
+    src: audio/placeholder.mp3
+  hack_fail:
+    src: audio/placeholder.mp3
+  hack_success:
+    src: audio/placeholder.mp3
+  if:
+    src: audio/placeholder.mp3
+  play:
+    src: audio/placeholder.mp3
+  run:
+    src: audio/placeholder.mp3
+  sleep:
+    src: audio/placeholder.mp3
+  static_burst:
+    src: audio/placeholder.mp3
+options:
+  musicFadeInDelay: 0.5
+  musicFadeInTime: 0.5
+  musicFadeOutTime: 0.5
+  volume: 0.5

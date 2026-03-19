@@ -1,0 +1,657 @@
+characters:
+  all_voices_react:
+    color: white
+    name: All_voices_react
+  ancestor:
+    color: '#ffd700'
+    name: Ancestor
+  ancestor_check:
+    color: white
+    name: Ancestor_check
+  ancestor_check_easy:
+    color: white
+    name: Ancestor_check_easy
+  ancestor_check_hard:
+    color: white
+    name: Ancestor_check_hard
+  ancestor_check_medium:
+    color: white
+    name: Ancestor_check_medium
+  ancestor_check_veryhard:
+    color: white
+    name: Ancestor_check_veryhard
+  ancestor_intro:
+    color: white
+    name: Ancestor_intro
+  ancestor_level_2:
+    color: white
+    name: Ancestor_level_2
+  ancestor_level_3:
+    color: white
+    name: Ancestor_level_3
+  ancestor_level_4:
+    color: white
+    name: Ancestor_level_4
+  ancestor_reaction_community:
+    color: white
+    name: Ancestor_reaction_community
+  ancestor_reaction_death:
+    color: white
+    name: Ancestor_reaction_death
+  ancestor_reaction_memory:
+    color: white
+    name: Ancestor_reaction_memory
+  ancestor_reaction_nature:
+    color: white
+    name: Ancestor_reaction_nature
+  ancestor_reaction_suffering:
+    color: white
+    name: Ancestor_reaction_suffering
+  attempt_hack:
+    color: white
+    name: Attempt_hack
+  beach_menu:
+    color: white
+    name: Beach_menu
+  check_ancestor_milestone:
+    color: white
+    name: Check_ancestor_milestone
+  check_hacker_milestone:
+    color: white
+    name: Check_hacker_milestone
+  check_implant_status:
+    color: white
+    name: Check_implant_status
+  check_relationship:
+    color: white
+    name: Check_relationship
+  check_survivor_milestone:
+    color: white
+    name: Check_survivor_milestone
+  check_time_warning:
+    color: white
+    name: Check_time_warning
+  choice_frame_ancestor:
+    color: white
+    name: Choice_frame_ancestor
+  choice_frame_hacker:
+    color: white
+    name: Choice_frame_hacker
+  choice_frame_survivor:
+    color: white
+    name: Choice_frame_survivor
+  clinic_doctor:
+    color: white
+    name: Clinic_doctor
+  clinic_main:
+    color: white
+    name: Clinic_main
+  clinic_patients:
+    color: white
+    name: Clinic_patients
+  clinic_records:
+    color: white
+    name: Clinic_records
+  collective_leader:
+    color: white
+    name: Collective_leader
+  credits:
+    color: white
+    name: Credits
+  debug_add_items:
+    color: white
+    name: Debug_add_items
+  debug_set_time:
+    color: white
+    name: Debug_set_time
+  debug_skip_to_map:
+    color: white
+    name: Debug_skip_to_map
+  deep_dive:
+    color: white
+    name: Deep_dive
+  detect_danger:
+    color: white
+    name: Detect_danger
+  display_time:
+    color: white
+    name: Display_time
+  doctor:
+    color: '#ffffff'
+    name: Doctor
+  ending_acceptance:
+    color: white
+    name: Ending_acceptance
+  ending_escape:
+    color: white
+    name: Ending_escape
+  ending_revolution:
+    color: white
+    name: Ending_revolution
+  ending_sacrifice:
+    color: white
+    name: Ending_sacrifice
+  ending_traitor:
+    color: white
+    name: Ending_traitor
+  ending_transcendence:
+    color: white
+    name: Ending_transcendence
+  ending_true:
+    color: white
+    name: Ending_true
+  ending_whole:
+    color: white
+    name: Ending_whole
+  fence:
+    color: white
+    name: Fence
+  final_choice:
+    color: white
+    name: Final_choice
+  flee_attempt:
+    color: white
+    name: Flee_attempt
+  game:
+    color: white
+    name: ''
+  game_map:
+    color: white
+    name: Game_map
+  game_map_loadButtons:
+    color: white
+    name: Game_map_loadbuttons
+  game_over:
+    color: white
+    name: Game_over
+  game_over_summary:
+    color: white
+    name: Game_over_summary
+  game_prompts:
+    color: white
+    name: Game_prompts
+  get_time_of_day:
+    color: white
+    name: Get_time_of_day
+  grey_button:
+    color: white
+    name: Grey_button
+  guard:
+    color: white
+    name: Guard
+  hacker:
+    color: '#00ff00'
+    name: Hacker
+  hacker_check:
+    color: white
+    name: Hacker_check
+  hacker_check_easy:
+    color: white
+    name: Hacker_check_easy
+  hacker_check_hard:
+    color: white
+    name: Hacker_check_hard
+  hacker_check_medium:
+    color: white
+    name: Hacker_check_medium
+  hacker_check_veryhard:
+    color: white
+    name: Hacker_check_veryhard
+  hacker_intro:
+    color: white
+    name: Hacker_intro
+  hacker_level_2:
+    color: white
+    name: Hacker_level_2
+  hacker_level_3:
+    color: white
+    name: Hacker_level_3
+  hacker_level_4:
+    color: white
+    name: Hacker_level_4
+  hacker_npc:
+    color: white
+    name: Hacker_npc
+  hacker_reaction_failure:
+    color: white
+    name: Hacker_reaction_failure
+  hacker_reaction_memory:
+    color: white
+    name: Hacker_reaction_memory
+  hacker_reaction_security:
+    color: white
+    name: Hacker_reaction_security
+  hacker_reaction_success:
+    color: white
+    name: Hacker_reaction_success
+  hacker_reaction_tech:
+    color: white
+    name: Hacker_reaction_tech
+  herbalist:
+    color: white
+    name: Herbalist
+  hide_all_buttons:
+    color: white
+    name: Hide_all_buttons
+  home_shack_compartment:
+    color: white
+    name: Home_shack_compartment
+  home_shack_deck:
+    color: white
+    name: Home_shack_deck
+  home_shack_deep_rest:
+    color: white
+    name: Home_shack_deep_rest
+  home_shack_entry:
+    color: white
+    name: Home_shack_entry
+  home_shack_find_deck:
+    color: white
+    name: Home_shack_find_deck
+  home_shack_implant:
+    color: white
+    name: Home_shack_implant
+  home_shack_implant_focus:
+    color: white
+    name: Home_shack_implant_focus
+  home_shack_inventory:
+    color: white
+    name: Home_shack_inventory
+  home_shack_loadButtons:
+    color: white
+    name: Home_shack_loadbuttons
+  home_shack_main:
+    color: white
+    name: Home_shack_main
+  home_shack_meditate:
+    color: white
+    name: Home_shack_meditate
+  home_shack_menu:
+    color: white
+    name: Home_shack_menu
+  home_shack_photo:
+    color: white
+    name: Home_shack_photo
+  home_shack_rest:
+    color: white
+    name: Home_shack_rest
+  home_shack_search:
+    color: white
+    name: Home_shack_search
+  home_shack_thorough_search:
+    color: white
+    name: Home_shack_thorough_search
+  home_shack_voices:
+    color: white
+    name: Home_shack_voices
+  hours_display:
+    color: white
+    name: Hours_display
+  initVariables:
+    color: white
+    name: Initvariables
+  internal:
+    color: white
+    name: internal
+  intro_ancestry_choice:
+    color: white
+    name: Intro_ancestry_choice
+  intro_check_body:
+    color: white
+    name: Intro_check_body
+  intro_end:
+    color: white
+    name: Intro_end
+  intro_first_outside:
+    color: white
+    name: Intro_first_outside
+  intro_identity_choice:
+    color: white
+    name: Intro_identity_choice
+  intro_look_around:
+    color: white
+    name: Intro_look_around
+  intro_meet_voices:
+    color: white
+    name: Intro_meet_voices
+  intro_stand_up:
+    color: white
+    name: Intro_stand_up
+  intro_start:
+    color: white
+    name: Intro_start
+  intro_try_remember:
+    color: white
+    name: Intro_try_remember
+  intro_wake_choices:
+    color: white
+    name: Intro_wake_choices
+  kundai:
+    color: white
+    name: Kundai
+  location_abandoned_lot:
+    color: white
+    name: Location_abandoned_lot
+  location_beach:
+    color: white
+    name: Location_beach
+  location_clinic:
+    color: white
+    name: Location_clinic
+  location_home_shack:
+    color: white
+    name: Location_home_shack
+  location_mama_nomi:
+    color: white
+    name: Location_mama_nomi
+  location_market:
+    color: white
+    name: Location_market
+  location_net_cafe:
+    color: white
+    name: Location_net_cafe
+  location_tango:
+    color: white
+    name: Location_tango
+  location_wine_farm:
+    color: white
+    name: Location_wine_farm
+  lot_collective_info:
+    color: white
+    name: Lot_collective_info
+  lot_lazarus_info:
+    color: white
+    name: Lot_lazarus_info
+  lot_main:
+    color: white
+    name: Lot_main
+  lot_meet_silas:
+    color: white
+    name: Lot_meet_silas
+  lot_talk_silas:
+    color: white
+    name: Lot_talk_silas
+  mama_nomi:
+    color: '#ffffff'
+    name: Mama Nomi
+  mama_nomi_explanation:
+    color: white
+    name: Mama_nomi_explanation
+  mama_nomi_first_meeting:
+    color: white
+    name: Mama_nomi_first_meeting
+  mama_nomi_menu:
+    color: white
+    name: Mama_nomi_menu
+  mama_nomi_talk:
+    color: white
+    name: Mama_nomi_talk
+  market_browse:
+    color: white
+    name: Market_browse
+  market_clothes:
+    color: white
+    name: Market_clothes
+  market_fence:
+    color: white
+    name: Market_fence
+  market_fence_buy:
+    color: white
+    name: Market_fence_buy
+  market_herbalist:
+    color: white
+    name: Market_herbalist
+  market_herbalist_buy:
+    color: white
+    name: Market_herbalist_buy
+  market_info:
+    color: white
+    name: Market_info
+  market_kids:
+    color: white
+    name: Market_kids
+  market_main:
+    color: white
+    name: Market_main
+  market_tech:
+    color: white
+    name: Market_tech
+  memory_ancestor_family:
+    color: white
+    name: Memory_ancestor_family
+  memory_hacker_childhood:
+    color: white
+    name: Memory_hacker_childhood
+  memory_survivor_street:
+    color: white
+    name: Memory_survivor_street
+  modify_relationship:
+    color: white
+    name: Modify_relationship
+  narrator:
+    color: '#ffffff'
+    name: ''
+  net_cafe_collective_meeting:
+    color: white
+    name: Net_cafe_collective_meeting
+  net_cafe_deep:
+    color: white
+    name: Net_cafe_deep
+  net_cafe_hackers:
+    color: white
+    name: Net_cafe_hackers
+  net_cafe_main:
+    color: white
+    name: Net_cafe_main
+  net_cafe_owner:
+    color: white
+    name: Net_cafe_owner
+  net_cafe_terminal:
+    color: white
+    name: Net_cafe_terminal
+  nurse:
+    color: white
+    name: Nurse
+  patient:
+    color: white
+    name: Patient
+  player:
+    color: '#ffa500'
+    name: Kundai
+  pre_intro:
+    color: white
+    name: Pre_intro
+  recover_memory:
+    color: white
+    name: Recover_memory
+  save_prompt:
+    color: white
+    name: Save_prompt
+  show_button:
+    color: white
+    name: Show_button
+  silas:
+    color: '#ffffff'
+    name: Silas
+  silas_backstory:
+    color: white
+    name: Silas_backstory
+  silas_explanation:
+    color: white
+    name: Silas_explanation
+  skip:
+    color: white
+    name: Skip
+  spend_hours:
+    color: white
+    name: Spend_hours
+  street_kid:
+    color: white
+    name: Street_kid
+  survivor:
+    color: '#aaaaaa'
+    name: Survivor
+  survivor_check:
+    color: white
+    name: Survivor_check
+  survivor_check_easy:
+    color: white
+    name: Survivor_check_easy
+  survivor_check_hard:
+    color: white
+    name: Survivor_check_hard
+  survivor_check_medium:
+    color: white
+    name: Survivor_check_medium
+  survivor_check_veryhard:
+    color: white
+    name: Survivor_check_veryhard
+  survivor_intro:
+    color: white
+    name: Survivor_intro
+  survivor_level_2:
+    color: white
+    name: Survivor_level_2
+  survivor_level_3:
+    color: white
+    name: Survivor_level_3
+  survivor_level_4:
+    color: white
+    name: Survivor_level_4
+  survivor_reaction_danger:
+    color: white
+    name: Survivor_reaction_danger
+  survivor_reaction_escape:
+    color: white
+    name: Survivor_reaction_escape
+  survivor_reaction_person:
+    color: white
+    name: Survivor_reaction_person
+  survivor_reaction_safe:
+    color: white
+    name: Survivor_reaction_safe
+  survivor_reaction_trust:
+    color: white
+    name: Survivor_reaction_trust
+  tango:
+    color: '#ffffff'
+    name: Tango
+  tango_examine_implant:
+    color: white
+    name: Tango_examine_implant
+  tango_first_meeting:
+    color: white
+    name: Tango_first_meeting
+  tango_menu:
+    color: white
+    name: Tango_menu
+  tango_shop:
+    color: white
+    name: Tango_shop
+  tech_dealer:
+    color: white
+    name: Tech_dealer
+  transition_glitch:
+    color: white
+    name: Transition_glitch
+  update_weather:
+    color: white
+    name: Update_weather
+  vendor:
+    color: white
+    name: Vendor
+  vendor2:
+    color: white
+    name: Vendor2
+  voice_death_all:
+    color: white
+    name: Voice_death_all
+  voice_death_ancestor:
+    color: white
+    name: Voice_death_ancestor
+  voice_death_hacker:
+    color: white
+    name: Voice_death_hacker
+  voice_death_survivor:
+    color: white
+    name: Voice_death_survivor
+  voice_dominates_ancestor:
+    color: white
+    name: Voice_dominates_ancestor
+  voice_dominates_hacker:
+    color: white
+    name: Voice_dominates_hacker
+  voice_dominates_survivor:
+    color: white
+    name: Voice_dominates_survivor
+  voice_level_up_ancestor:
+    color: white
+    name: Voice_level_up_ancestor
+  voice_level_up_hacker:
+    color: white
+    name: Voice_level_up_hacker
+  voice_level_up_survivor:
+    color: white
+    name: Voice_level_up_survivor
+  voice_random_pep_talk:
+    color: white
+    name: Voice_random_pep_talk
+  voice_random_worry:
+    color: white
+    name: Voice_random_worry
+  voice_reaction_collective_meeting:
+    color: white
+    name: Voice_reaction_collective_meeting
+  voice_reaction_final_choice:
+    color: white
+    name: Voice_reaction_final_choice
+  voice_reaction_first_memory:
+    color: white
+    name: Voice_reaction_first_memory
+  voice_reaction_implant_damage:
+    color: white
+    name: Voice_reaction_implant_damage
+  voice_reaction_wine_farm:
+    color: white
+    name: Voice_reaction_wine_farm
+  voices_agree_action:
+    color: white
+    name: Voices_agree_action
+  voices_argue:
+    color: white
+    name: Voices_argue
+  voices_argue_morality:
+    color: white
+    name: Voices_argue_morality
+  voices_argue_risk:
+    color: white
+    name: Voices_argue_risk
+  voices_argue_trust:
+    color: white
+    name: Voices_argue_trust
+  voices_harmonize:
+    color: white
+    name: Voices_harmonize
+  voices_moment_peace:
+    color: white
+    name: Voices_moment_peace
+  wine_farm_explore:
+    color: white
+    name: Wine_farm_explore
+  wine_farm_front:
+    color: white
+    name: Wine_farm_front
+  wine_farm_hack:
+    color: white
+    name: Wine_farm_hack
+  wine_farm_main:
+    color: white
+    name: Wine_farm_main
+  wine_farm_sneak:
+    color: white
+    name: Wine_farm_sneak
+  worker:
+    color: white
+    name: Worker
+config:
+  imagesPath: img/characters/

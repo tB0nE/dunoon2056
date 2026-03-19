@@ -1,0 +1,391 @@
+// VOICES - Internal voices representing different aspects of the player's psyche
+// Inspired by Disco Elysium's skill system
+
+// ==================== VOICE DEFINITIONS ====================
+
+hacker_intro:
+    talk hacker internal "I'm your edge in the digital world. I know code like you know breathing."
+    talk hacker internal "Every system has a weakness. Every lock has a key. We just have to find it."
+    talk hacker internal "The implant... it's not just damage. It's architecture. And architecture can be navigated."
+
+hacker_reaction_tech:
+    talk hacker internal "Interesting. This is custom work. Military-grade components, but civilian-grade assembly."
+
+hacker_reaction_security:
+    talk hacker internal "ICE pattern: Aries standard. Give me ten minutes and I'll have us through."
+
+hacker_reaction_memory:
+    talk hacker internal "Data fragment detected. Corrupted, but salvageable. Let me see what I can recover."
+
+hacker_reaction_failure:
+    talk hacker internal "The system beat us this time. But we learned something. That's data too."
+
+hacker_reaction_success:
+    talk hacker internal "Access granted. The digital world opens before us."
+
+survivor_intro:
+    talk survivor internal "I'm what kept you alive this long. Listen to me."
+    talk survivor internal "Trust your instincts. They're honed by years of hard lessons."
+    talk survivor internal "The streets teach you things books never will. I remember what the streets taught us."
+
+survivor_reaction_danger:
+    talk survivor internal "Something's wrong. Don't know what yet, but feel it. Watch your back."
+
+survivor_reaction_person:
+    talk survivor internal "This one's hiding something. The eyes don't match the smile."
+
+survivor_reaction_safe:
+    talk survivor internal "We can rest here. For now. Stay alert."
+
+survivor_reaction_trust:
+    talk survivor internal "Maybe. Maybe not. Time tells truth that tongues won't."
+
+survivor_reaction_escape:
+    talk survivor internal "Three exits. The window's fastest, the back door's safest, the front's suicide."
+
+ancestor_intro:
+    talk ancestor internal "I am the voice of those who came before. Their strength flows through you."
+    talk ancestor internal "We do not walk alone. The ancestors travel with us, in blood and in memory."
+    talk ancestor internal "What you have lost is not gone. It waits in the deeper places."
+
+ancestor_reaction_memory:
+    talk ancestor internal "This fragment... it carries weight. Emotional weight. Sit with it. Let it speak."
+
+ancestor_reaction_suffering:
+    talk ancestor internal "Pain is a teacher. Our people have learned many lessons. This too shall pass."
+
+ancestor_reaction_community:
+    talk ancestor internal "These are your people. Not by blood, perhaps. But by struggle. By hope."
+
+ancestor_reaction_nature:
+    talk ancestor internal "The ocean does not hurry. The mountains do not rush. We can learn from this."
+
+ancestor_reaction_death:
+    talk ancestor internal "All journeys end. But endings are also beginnings. The circle continues."
+
+voices_argue_trust:
+    talk survivor internal "Don't trust them. Everyone has an angle."
+    talk ancestor internal "Trust is how we survive. Not alone, but together."
+    talk hacker internal "Run the probabilities. 73% chance they're genuine. 27% chance they're playing us."
+    "The voices argue in your head. You'll have to decide for yourself."
+
+voices_argue_risk:
+    talk hacker internal "The potential reward justifies the risk. We have to try."
+    talk survivor internal "Risk without backup is suicide. We need a plan B."
+    talk ancestor internal "What does your heart tell you? The numbers are not everything."
+
+voices_argue_morality:
+    talk survivor internal "Do what you have to do. Survive. That's what matters."
+    talk ancestor internal "Survival without honor is just a slower death."
+    talk hacker internal "Morality is a variable. Weigh it accordingly."
+
+voices_agree_action:
+    talk hacker internal "This is the optimal path."
+    talk survivor internal "Finally, something we can all agree on."
+    talk ancestor internal "The way forward is clear. Walk it with confidence."
+
+voices_moment_peace:
+    "For once, all three voices fall silent. A moment of peace in the chaos."
+    talk ancestor internal "This... this is good. Remember this feeling."
+
+hacker_level_2:
+    talk hacker internal "I'm getting stronger. The connections are clearer now."
+    "<span class='success'>[HACKER LEVEL 2 UNLOCKED: Basic encryption bypass]</span>"
+
+hacker_level_3:
+    talk hacker internal "Advanced protocols... I remember them now. Corporate ICE doesn't scare me."
+    "<span class='success'>[HACKER LEVEL 3 UNLOCKED: Deep Net access, improved hacking]</span>"
+
+hacker_level_4:
+    talk hacker internal "We're not just good at this. We're exceptional. They should have killed us when they had the chance."
+    "<span class='success'>[HACKER LEVEL 4 UNLOCKED: Military-grade ICE bypass, implant direct access]</span>"
+
+survivor_level_2:
+    talk survivor internal "I'm sharper now. Reading people. Reading rooms. We won't be caught off guard."
+    "<span class='success'>[SURVIVOR LEVEL 2 UNLOCKED: Improved threat detection]</span>"
+
+survivor_level_3:
+    talk survivor internal "I can find a way out of anywhere. Anyone can be read. Everyone has a tell."
+    "<span class='success'>[SURVIVOR LEVEL 3 UNLOCKED: Escape artist, human lie detector]</span>"
+
+survivor_level_4:
+    talk survivor internal "We've survived things that would break anyone else. We're not just surviving anymore. We're thriving."
+    "<span class='success'>[SURVIVOR LEVEL 4 UNLOCKED: Intimidation, perfect escape routes]</span>"
+
+ancestor_level_2:
+    talk ancestor internal "The ancestors speak more clearly now. Their wisdom flows through us."
+    "<span class='success'>[ANCESTOR LEVEL 2 UNLOCKED: Improved memory recovery]</span>"
+
+ancestor_level_3:
+    talk ancestor internal "We carry the strength of generations. No corporate experiment can take that from us."
+    "<span class='success'>[ANCESTOR LEVEL 3 UNLOCKED: Emotional insight, community bonds]</span>"
+
+ancestor_level_4:
+    talk ancestor internal "We are more than this moment. More than this struggle. We are the continuation of something ancient and powerful."
+    "<span class='success'>[ANCESTOR LEVEL 4 UNLOCKED: True memory recovery, spiritual guidance]</span>"
+
+memory_hacker_childhood:
+    talk hacker internal "I remember... building something. A computer from scrap parts. We were always good with tech."
+    "You see a flash: young hands connecting wires, a screen flickering to life, a feeling of pure joy."
+    set data.player.memoriesRecovered (+ $data.player.memoriesRecovered 1)
+
+memory_survivor_street:
+    talk survivor internal "I remember the streets. Running. Hiding. Learning who to trust."
+    "You see a flash: cold nights, empty stomach, a stranger's kindness, a hard-won lesson."
+    set data.player.memoriesRecovered (+ $data.player.memoriesRecovered 1)
+
+memory_ancestor_family:
+    talk ancestor internal "I remember... a woman. Your mother. She sang to you in a language you've forgotten."
+    "You see a flash: strong arms holding you, a voice like warm honey, the smell of home."
+    set data.player.memoriesRecovered (+ $data.player.memoriesRecovered 1)
+
+hacker_check:
+    set data.check.result false
+    if (< $data.skills.hacker 1):
+        talk hacker internal "I'm too weak to help with this."
+    else:
+        set data.check.roll (random 1 100)
+        set data.check.skillBonus (* $data.skills.hacker 20)
+        set data.check.threshold (- 100 $data.check.difficulty)
+        set data.check.threshold (+ $data.check.threshold $data.check.skillBonus)
+        if (<= $data.check.roll $data.check.threshold):
+            set data.check.result true
+        else:
+            if (< $data.skills.hacker 2):
+                talk hacker internal "I want to help, but I'm not strong enough yet. We need more practice."
+            else:
+                talk hacker internal "The numbers aren't in our favor this time."
+
+survivor_check:
+    set data.check.result false
+    if (< $data.skills.survivor 1):
+        talk survivor internal "I'm too weak to help with this."
+    else:
+        set data.check.roll (random 1 100)
+        set data.check.skillBonus (* $data.skills.survivor 20)
+        set data.check.threshold (- 100 $data.check.difficulty)
+        set data.check.threshold (+ $data.check.threshold $data.check.skillBonus)
+        if (<= $data.check.roll $data.check.threshold):
+            set data.check.result true
+        else:
+            if (< $data.skills.survivor 2):
+                talk survivor internal "I'm trying, but my instincts are still recovering."
+            else:
+                talk survivor internal "Something's clouding my read on this."
+
+ancestor_check:
+    set data.check.result false
+    if (< $data.skills.ancestor 1):
+        talk ancestor internal "I'm too weak to help with this."
+    else:
+        set data.check.roll (random 1 100)
+        set data.check.skillBonus (* $data.skills.ancestor 20)
+        set data.check.threshold (- 100 $data.check.difficulty)
+        set data.check.threshold (+ $data.check.threshold $data.check.skillBonus)
+        if (<= $data.check.roll $data.check.threshold):
+            set data.check.result true
+        else:
+            if (< $data.skills.ancestor 2):
+                talk ancestor internal "The connection is weak. The ancestors speak, but I cannot hear them clearly."
+            else:
+                talk ancestor internal "The wisdom is there, but the path is hidden."
+
+hacker_check_easy:
+    set data.check.difficulty 30
+    run hacker_check
+
+survivor_check_easy:
+    set data.check.difficulty 30
+    run survivor_check
+
+ancestor_check_easy:
+    set data.check.difficulty 30
+    run ancestor_check
+
+hacker_check_medium:
+    set data.check.difficulty 50
+    run hacker_check
+
+survivor_check_medium:
+    set data.check.difficulty 50
+    run survivor_check
+
+ancestor_check_medium:
+    set data.check.difficulty 50
+    run ancestor_check
+
+hacker_check_hard:
+    set data.check.difficulty 70
+    run hacker_check
+
+survivor_check_hard:
+    set data.check.difficulty 70
+    run survivor_check
+
+ancestor_check_hard:
+    set data.check.difficulty 70
+    run ancestor_check
+
+hacker_check_veryhard:
+    set data.check.difficulty 85
+    run hacker_check
+
+survivor_check_veryhard:
+    set data.check.difficulty 85
+    run survivor_check
+
+ancestor_check_veryhard:
+    set data.check.difficulty 85
+    run ancestor_check
+
+voices_harmonize:
+    "For a moment, all three voices speak as one."
+    talk hacker internal "We are not broken."
+    talk survivor internal "We are not lost."
+    talk ancestor internal "We are Kundai. And we will find our way."
+    set data.home.voicesHarmonized true
+    add_level hacker 1
+    add_level survivor 1
+    add_level ancestor 1
+
+voice_dominates_hacker:
+    "The Hacker's voice rises above the others, sharp and clear."
+    talk hacker internal "Enough debate. The optimal path is clear. We act now."
+    talk survivor internal "...Fine. But if this goes wrong..."
+    talk ancestor internal "We trust your judgment. Do not make us regret it."
+
+voice_dominates_survivor:
+    "The Survivor's voice rises above the others, urgent and commanding."
+    talk survivor internal "Stop. Look. Listen. Something's wrong here. We need to be smart."
+    talk hacker internal "The data doesn't show any threats..."
+    talk survivor internal "The data doesn't show everything. Trust me."
+
+voice_dominates_ancestor:
+    "The Ancestor's voice rises above the others, ancient and patient."
+    talk ancestor internal "Peace. All of you. We are forgetting what matters."
+    talk ancestor internal "This is not just about survival. This is about who we are. What we stand for."
+    talk ancestor internal "Let us choose the path that honors our ancestors."
+
+voice_death_hacker:
+    talk hacker internal "Systems... shutting down. But the data... the truth... it's out there now."
+    talk hacker internal "We did good work. We... we were a good system."
+
+voice_death_survivor:
+    talk survivor internal "We made it further than I thought we would. We fought. We survived."
+    talk survivor internal "In the end... that's all anyone can do."
+
+voice_death_ancestor:
+    talk ancestor internal "The circle closes. As it always does. As it always will."
+    talk ancestor internal "We return to the ancestors. They are waiting. They are proud."
+
+voice_death_all:
+    "The voices fall silent one by one."
+    talk hacker internal "Goodbye..."
+    talk survivor internal "Stay strong..."
+    talk ancestor internal "Until we meet again..."
+    "And then there is only darkness."
+
+voice_reaction_first_memory:
+    talk hacker internal "Data recovered. Fragmentary, but real."
+    talk survivor internal "It's a start. We're starting to remember."
+    talk ancestor internal "Welcome back, child. You are beginning to find yourself."
+
+voice_reaction_wine_farm:
+    talk survivor internal "This place... something bad happened here. I can feel it."
+    talk hacker internal "Security's too tight for a farm. They're hiding something."
+    talk ancestor internal "The land remembers. The vines grow on blood and suffering."
+
+voice_reaction_implant_damage:
+    talk hacker internal "The cascade is accelerating. We need more time."
+    talk survivor internal "Stay focused. We've survived worse. We can survive this."
+    talk ancestor internal "Even broken things have purpose. Even damaged minds can find wisdom."
+
+voice_reaction_collective_meeting:
+    talk hacker internal "These are our people. Our cell. We fought together."
+    talk survivor internal "Old allies. But can we still trust them? We've changed."
+    talk ancestor internal "Family isn't always blood. These people chose us. We chose them."
+
+voice_reaction_final_choice:
+    talk hacker internal "All variables calculated. All paths analyzed. The choice is yours."
+    talk survivor internal "Whatever you choose, commit to it. Half-measures get you killed."
+    talk ancestor internal "Listen to your heart. It knows the way, even when the mind is lost."
+
+voice_random_pep_talk:
+    set data.voice.randomLine (random 1 6)
+    if (== $data.voice.randomLine 1):
+        talk hacker internal "Keep focused. Every piece of data brings us closer to the truth."
+    elseif (== $data.voice.randomLine 2):
+        talk survivor internal "Eyes open. The streets are watching."
+    elseif (== $data.voice.randomLine 3):
+        talk ancestor internal "Remember why we fight. Remember who we fight for."
+    elseif (== $data.voice.randomLine 4):
+        talk hacker internal "The implant is stable for now. But we're on borrowed time."
+    elseif (== $data.voice.randomLine 5):
+        talk survivor internal "Trust your gut. It's kept us alive this far."
+    else:
+        talk ancestor internal "The ancestors are with us. We do not walk alone."
+
+voice_random_worry:
+    set data.voice.worryLine (random 1 4)
+    if (== $data.voice.worryLine 1):
+        talk hacker internal "The degradation rate is accelerating. We need to move faster."
+    elseif (== $data.voice.worryLine 2):
+        talk survivor internal "Something's watching us. I can feel it."
+    elseif (== $data.voice.worryLine 3):
+        talk ancestor internal "The path ahead is clouded. I cannot see what waits."
+    else:
+        talk survivor internal "We're running out of options. And time."
+
+choice_frame_hacker:
+    talk hacker internal "I see three possibilities, each with calculated risks."
+    "The Hacker breaks down the options in your mind."
+
+choice_frame_survivor:
+    talk survivor internal "Look at what we might lose. Look at what we might gain."
+    "The Survivor assesses the dangers."
+
+choice_frame_ancestor:
+    talk ancestor internal "Which path honors who we are? Who we want to be?"
+    "The Ancestor speaks of deeper values."
+
+voice_level_up_hacker:
+    add_level hacker 1
+    talk hacker internal "Yes... I feel stronger. More capable. The code flows clearer."
+    "<span class='success'>[HACKER HAS GROWN STRONGER]</span>"
+    run check_hacker_milestone
+
+voice_level_up_survivor:
+    add_level survivor 1
+    talk survivor internal "Sharp instincts. Keener awareness. We're getting better at this."
+    "<span class='success'>[SURVIVOR HAS GROWN STRONGER]</span>"
+    run check_survivor_milestone
+
+voice_level_up_ancestor:
+    add_level ancestor 1
+    talk ancestor internal "The connection deepens. The ancestors speak more clearly."
+    "<span class='success'>[ANCESTOR HAS GROWN STRONGER]</span>"
+    run check_ancestor_milestone
+
+check_hacker_milestone:
+    if (== $data.skills.hacker 2):
+        run hacker_level_2
+    elseif (== $data.skills.hacker 3):
+        run hacker_level_3
+    elseif (== $data.skills.hacker 4):
+        run hacker_level_4
+
+check_survivor_milestone:
+    if (== $data.skills.survivor 2):
+        run survivor_level_2
+    elseif (== $data.skills.survivor 3):
+        run survivor_level_3
+    elseif (== $data.skills.survivor 4):
+        run survivor_level_4
+
+check_ancestor_milestone:
+    if (== $data.skills.ancestor 2):
+        run ancestor_level_2
+    elseif (== $data.skills.ancestor 3):
+        run ancestor_level_3
+    elseif (== $data.skills.ancestor 4):
+        run ancestor_level_4

@@ -1,0 +1,22 @@
+---
+categories:
+- id: default
+  title: Default quest category
+quests:
+  main_story:
+    category: default
+    description: Discover your identity and find a way to survive the next 100 hours.
+    objectives:
+      find_culprits:
+        description: Objective find_culprits
+      find_mama_nomi:
+        description: Objective find_mama_nomi
+      fix_implant:
+        description: Objective fix_implant
+      hidden_partition:
+        description: Objective hidden_partition
+      recover_memories:
+        description: Objective recover_memories
+      start:
+        description: Begin the journey.
+    title: Survival in Dunoon

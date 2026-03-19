@@ -1,0 +1,390 @@
+================================================================================
+AI ART GENERATION PROMPTS - DUNOON 2056
+================================================================================
+
+This document contains production-ready prompts for AI art generation.
+Optimized for: Midjourney v6, DALL-E 3, Stable Diffusion XL
+
+Each prompt includes:
+- Main prompt (positive)
+- Negative prompt (what to avoid)
+- Technical settings
+- Style reference notes
+
+================================================================================
+1. BACKGROUND EXAMPLE - SHACK INTERIOR (NIGHT)
+================================================================================
+
+MAIN PROMPT:
+---
+Interior view of a small cramped shack in an African township, night time, 
+corrugated iron walls and ceiling with rust stains, thin mattress on floor 
+with tattered blanket, camp stove in corner, bucket of water, canned food 
+on makeshift shelf, single cracked dirty window showing maze of shacks 
+outside under starlight, power cables running along ceiling, faint blue 
+glow from neural implant port on sleeping figure's neck, oppressive 
+cramped atmosphere, lived-in poverty but not hopeless, warm brown and 
+orange tones inside contrasting with cool blue outside, cyberpunk 
+african aesthetic, volumetric lighting from window, dust particles 
+suspended in air, highly detailed, concept art, digital painting, 
+1920x1080 aspect ratio, professional game art
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Interior view of a small cramped shack in an African township at night, 
+corrugated iron walls, thin mattress on floor, camp stove, cracked window 
+showing shacks outside, faint blue neural implant glow, cramped but lived-in, 
+warm brown orange tones inside cool blue outside --ar 16:9 --v 6 --style raw 
+--s 750 --c 15
+---
+
+NEGATIVE PROMPT:
+---
+clean, modern, spacious, western house, furniture, electricity, bright 
+lighting, happy, cheerful, white walls, brand new, empty, soulless, 
+photorealistic people, text, watermark, signature, blurry, low quality, 
+distorted, deformed
+---
+
+TECHNICAL SETTINGS:
+- Aspect Ratio: 16:9 (1920x1080)
+- Style: Digital concept art, game background
+- Model: Midjourney v6 or SDXL with cyberpunk/african finetune
+- Steps: 40-50 (SDXL)
+- CFG Scale: 7-8
+- Sampler: DPM++ 2M Karras
+
+STYLE NOTES:
+- Reference: Bladerunner 2049's color grading
+- Reference: Photos of South African townships (Khayelitsha, Dunoon)
+- Contrast: Warm interior vs cool exterior
+- Key detail: Neural implant glow (cyberpunk element)
+
+================================================================================
+2. CHARACTER EXAMPLE - MAMA NOMI
+================================================================================
+
+MAIN PROMPT:
+---
+Full body character portrait of Mama Nomi, a large Black South African 
+woman in her 50s-60s, warm matronly presence, kind weathered face with 
+laugh lines around eyes, wise knowing eyes, deep brown beautiful aging 
+skin, wearing traditional African dress with modern practical elements 
+and a colorful headwrap, simple bead jewelry, apron over dress from 
+cooking, strong capable hands, standing behind a restaurant counter, 
+warm welcoming expression, soft smile, community elder presence, 
+South African township setting, character concept art, game asset, 
+clean lines, consistent design, front facing view, white background, 
+professional character design
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Character portrait of Mama Nomi, large Black South African woman 50s-60s, 
+kind weathered face, traditional African dress with headwrap, apron, 
+warm welcoming expression, community elder presence, character concept 
+art, game asset, front facing, white background --ar 3:4 --v 6 --style raw 
+--s 500 --c 10
+---
+
+NEGATIVE PROMPT:
+---
+thin, young, western clothing, sexy, sexualized, revealing, makeup, 
+modern fashion, angry, sad, multiple people, background details, 
+shadows, harsh lighting, text, watermark, deformed hands, extra fingers, 
+bad anatomy, blurry, low quality
+---
+
+TECHNICAL SETTINGS:
+- Aspect Ratio: 3:4 (portrait orientation)
+- Style: Clean character concept, white/grey background
+- Model: Midjourney v6 or SDXL
+- Steps: 30-40 (SDXL)
+- CFG Scale: 6-7
+- Sampler: DPM++ 2M Karras
+
+EXPRESSION VARIANTS (append to base prompt):
+1. "warm welcoming smile, eyes crinkled with joy"
+2. "concerned expression, worried eyes, slight frown"
+3. "stern serious expression, firm gaze, authoritative"
+4. "sad knowing expression, distant gaze, melancholic"
+5. "hopeful expression, gentle smile, encouraging"
+
+POSE VARIANTS (append to base prompt):
+1. "standing behind counter, hands on surface"
+2. "holding plate of food, serving gesture"
+3. "sitting at table, leaning forward in conversation"
+4. "looking out window, worried posture"
+
+STYLE NOTES:
+- Reference: South African grandmother aesthetics
+- Reference: Traditional Xhosa/Zulu dress patterns
+- Key: Warmth and authority combined
+- Avoid: Stereotypes, make her dignified not comedic
+
+================================================================================
+3. ITEM EXAMPLE - NEURAL DECK
+================================================================================
+
+MAIN PROMPT:
+---
+Isometric view of a neural deck hacking device, tablet-sized cyberpunk 
+gadget, gunmetal gray metal casing with copper accent panels, cracked 
+but functional screen glowing with data streams, exposed circuitry on 
+sides, cable port for neural connection, small antenna, indicator 
+lights in blue and amber, wear marks and scratches from heavy use, 
+stickers and etchings from previous owner, custom modifications visible, 
+old model but well-maintained, tech aesthetic, on plain background, 
+product render style, game inventory item icon, highly detailed, 
+3D render quality, studio lighting
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Isometric neural deck hacking device, tablet-sized cyberpunk gadget, 
+gunmetal gray copper accents, cracked glowing screen, exposed circuitry, 
+cable port, indicator lights, worn scratched surface, stickers, tech 
+aesthetic, plain background, product render, game icon --ar 1:1 --v 6 
+--style raw --s 400 --c 5
+---
+
+NEGATIVE PROMPT:
+---
+clean new pristine, apple product, modern smartphone, bright colors, 
+weapons, gun, knife, organic materials, wood, fabric, hands holding, 
+background environment, text, logo, watermark, low quality, blurry
+---
+
+TECHNICAL SETTINGS:
+- Aspect Ratio: 1:1 (square for inventory icons)
+- Style: Product render, isometric view
+- Model: SDXL or Midjourney v6
+- Steps: 35-45 (SDXL)
+- CFG Scale: 7-8
+- Sampler: DPM++ 2M Karras
+
+STATE VARIANTS (append to base prompt):
+1. "screen dark, single amber standby light" (idle)
+2. "screen active, glowing blue, data scrolling" (active)
+3. "cable connected to port, intense glow" (connected)
+4. "sparks, cracked screen worse, damage visible" (damaged)
+
+STYLE NOTES:
+- Reference: Cyberdeck from Cyberpunk 2020/2077
+- Reference: Old rugged tablets, field equipment
+- Key: Functional but hacked-together aesthetic
+- Scale reference: Include in prompt if needed
+
+================================================================================
+4. SCENE EXAMPLE - FIRST MEETING WITH MAMA NOMI
+================================================================================
+
+MAIN PROMPT:
+---
+Interior scene of Mama Nomi's restaurant in South African township, 
+dim warm lighting from string lights overhead, long wooden counter with 
+kitchen visible behind, plastic tables and chairs, bank of old computer 
+terminals in corner with cables running along ceiling, African textiles 
+and photos on walls, steam rising from cooking pots, Mama Nomi a large 
+Black woman in traditional dress and headwrap standing behind counter 
+with welcoming expression, Kunday a young Black person with amnesiac 
+confused expression sitting at counter with plate of pap and stew in 
+front of them, community gathering place atmosphere, warm colors, 
+digital art, visual novel style, cinematic composition, highly detailed
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Interior of Mama Nomi's township restaurant, warm dim string lights, 
+long counter with kitchen behind, plastic tables, old computer terminals 
+in corner, Mama Nomi large Black woman traditional dress welcoming 
+expression, young confused Black person sitting at counter with plate 
+of food, community atmosphere, warm colors, visual novel scene --ar 16:9 
+--v 6 --style raw --s 600 --c 20
+---
+
+NEGATIVE PROMPT:
+---
+empty restaurant, modern restaurant, fine dining, white tablecloths, 
+western food, white people, clean pristine, bright lighting, multiple 
+scenes, comic panels, text bubbles, watermark, low quality, blurry, 
+deformed faces, bad anatomy
+---
+
+TECHNICAL SETTINGS:
+- Aspect Ratio: 16:9 (scene composition)
+- Style: Visual novel CG, cinematic
+- Model: SDXL or Midjourney v6
+- Steps: 40-50 (SDXL)
+- CFG Scale: 7-8
+- Sampler: DPM++ 2M Karras
+
+COMPOSITION NOTES:
+- Two-shot: Mama Nomi behind counter, Kunday in foreground
+- Focus on interaction between characters
+- Background establishes location
+- Food visible as prop
+- Lighting highlights character faces
+
+STYLE NOTES:
+- Reference: Visual novel CG art (Disco Elysium style)
+- Warm, intimate atmosphere
+- Characters more detailed than backgrounds
+- Emphasize the connection between characters
+
+================================================================================
+5. MAP EXAMPLE - DUNOON TOWNSHIP MAP
+================================================================================
+
+MAIN PROMPT:
+---
+Stylized isometric game map of Dunoon township in South Africa, aerial 
+view, maze of small corrugated iron shacks clustered together, dirt 
+paths between buildings, key locations marked with glowing icons: 
+home shack, Mama Nomi's restaurant with food symbol, Tango's repair 
+shop with gear symbol, market area with vendor stalls, net cafe with 
+computer symbol, clinic with medical cross, abandoned lot, distant 
+wine farm vineyards on edge, Atlantic ocean on one side, Cape Town 
+skyscrapers visible on distant horizon, power lines crisscrossing above, 
+warm earth tones with cyberpunk accent colors for icons, clean game UI 
+style, navigational map, simple but atmospheric, 1920x1080
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Isometric game map of Dunoon township, aerial view, maze of corrugated 
+iron shacks, dirt paths, glowing location icons for restaurant repair 
+shop market cafe clinic, distant vineyards and ocean, Cape Town skyline 
+on horizon, power lines, earth tones with cyberpunk accent colors, game 
+UI style, navigational map --ar 16:9 --v 6 --style raw --s 500 --c 15
+---
+
+NEGATIVE PROMPT:
+---
+realistic satellite photo, cluttered messy, text labels, complex legend, 
+3D realistic buildings, cars, people walking around, photorealistic, 
+dark gloomy, rain, night time, western city, american suburb, low 
+quality, blurry, distorted
+---
+
+TECHNICAL SETTINGS:
+- Aspect Ratio: 16:9 (full screen map)
+- Style: Stylized isometric, game UI
+- Model: SDXL or Midjourney v6
+- Steps: 40-50 (SDXL)
+- CFG Scale: 7-8
+- Sampler: DPM++ 2M Karras
+
+POST-PROCESSING NOTES:
+- AI generates base map, then:
+- Add location icons manually in post
+- Add button highlights in engine
+- Keep base clean for UI overlay
+- May need to generate icon set separately
+
+ICON SET (generate separately):
+- Home icon (shack symbol)
+- Food icon (plate/bowl)
+- Tech icon (gear/wrench)
+- Market icon (vendor stall)
+- Net icon (computer/wifi)
+- Medical icon (cross/hospital)
+- Warning icon (exclamation)
+
+STYLE NOTES:
+- Reference: Disco Elysium map aesthetic
+- Reference: Isometric mobile game maps
+- Clean enough to overlay UI
+- Atmospheric but functional
+- Day lighting (noon for even shadows)
+
+================================================================================
+BONUS: MEMORY SEQUENCE OVERLAY
+================================================================================
+
+MAIN PROMPT:
+---
+Abstract glitch art overlay, corrupted digital memory visualization, 
+static noise pattern, scan lines, data corruption artifacts, cyan 
+magenta color shift, fragmented images dissolving into pixels, dreamy 
+distorted effect, transparent edges, digital decay aesthetic, screen 
+overlay effect, 1920x1080, dark background with bright glitch elements
+---
+
+ALTERNATIVE (Midjourney format):
+---
+Abstract glitch art overlay, corrupted digital memory, static noise, 
+scan lines, cyan magenta color shift, dissolving pixels, digital decay, 
+screen overlay effect, transparent edges --ar 16:9 --v 6 --style raw 
+--s 300 --c 30
+---
+
+USAGE:
+- Layer over backgrounds during memory sequences
+- Reduce opacity 30-50%
+- Animate in engine with additional effects
+
+================================================================================
+GENERAL STYLE GUIDELINES FOR ALL PROMPTS
+================================================================================
+
+CONSISTENT MODIFIERS TO INCLUDE:
+- "African cyberpunk aesthetic"
+- "township setting, South Africa"
+- "game art, concept art, digital painting"
+- "highly detailed"
+- "professional quality"
+
+LIGHTING BY TIME:
+- Morning: "warm golden morning light, soft shadows"
+- Afternoon: "harsh bright sunlight, sharp shadows, dust in air"
+- Evening: "golden hour, long shadows, orange pink sky"
+- Night: "cool blue moonlight, warm interior lights, high contrast"
+
+COLOR PALETTE:
+- Primary: Earth tones (browns, oranges, terracotta)
+- Secondary: Cyberpunk accents (cyan, magenta, neon)
+- Neutral: Grays, blacks for tech/metal
+- Warm: Ambers, golds for safe spaces
+- Cool: Blues, teals for corporate/dangerous spaces
+
+QUALITY MODIFIERS (append to any prompt):
+- "highly detailed, intricate details, sharp focus"
+- "professional digital art, concept art quality"
+- "8k resolution, masterpiece quality"
+
+NEGATIVE PROMPT UNIVERSAL:
+- "text, watermark, signature, logo, username"
+- "blurry, low quality, pixelated, distorted"
+- "deformed, bad anatomy, extra limbs"
+- "photorealistic faces (for backgrounds)"
+
+================================================================================
+WORKFLOW RECOMMENDATIONS
+================================================================================
+
+1. GENERATE BASE ASSETS:
+   - Use these prompts as starting points
+   - Generate multiple variations (4-8 per asset)
+   - Select best base for refinement
+
+2. ITERATE AND REFINE:
+   - Use image-to-image for variations
+   - Adjust prompts based on results
+   - Maintain consistency across similar assets
+
+3. POST-PROCESSING:
+   - Upscale final selections
+   - Clean up artifacts
+   - Add consistent color grading
+   - Separate elements for parallax/animation
+
+4. ORGANIZATION:
+   - Save prompt used with each generated image
+   - Document successful prompt variations
+   - Create style reference images for consistency
+
+================================================================================
+END OF AI ART PROMPTS DOCUMENT
+================================================================================

@@ -1,0 +1,47 @@
+skillChecks:
+  difficultyText:
+  - - 0
+    - Very Easy
+  - - 10
+    - Easy
+  - - 30
+    - Medium
+  - - 50
+    - Hard
+  - - 70
+    - Very Hard
+  - - 80
+    - Extremely Hard
+  - - 90
+    - Near Impossible
+  failureChance: 1
+  rollRange: 100
+  skillMultiplier: 10
+skills:
+  And:
+    description: DESC
+    icon: img/ui/default_item.png
+    maxLevel: 10
+    name: And
+    startingLevel: 0
+  ancestor:
+    description: Your connection to the wisdom of those who came before
+    hidden: true
+    icon: img/icons/ancestor.png
+    maxLevel: 10
+    name: Ancestor
+    startingLevel: 0
+  hacker:
+    description: Your technical knowledge and ability to manipulate digital systems
+    hidden: true
+    icon: img/icons/hacker.png
+    maxLevel: 10
+    name: Hacker
+    startingLevel: 0
+  survivor:
+    description: Your street smarts and ability to stay alive in dangerous situations
+    hidden: true
+    icon: img/icons/survivor.png
+    maxLevel: 10
+    name: Survivor
+    startingLevel: 0

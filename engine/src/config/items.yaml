@@ -1,0 +1,119 @@
+categories:
+- id: my_category
+  title: Some Category
+items:
+  access_codes:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Access_codes
+  armored_jacket:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Armored_jacket
+  credchip:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Credchip
+  credchip_files:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Credchip_files
+  dark_clothes:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Dark_clothes
+  data_chip:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Data_chip
+  fake_id:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Fake_id
+  ice_breaker:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Ice_breaker
+  lazarus_files:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Lazarus_files
+  lockpicks:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Lockpicks
+  medical_stims:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Medical_stims
+  neural_deck:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Neural_deck
+  pain_meds:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Pain_meds
+  secret_photo:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Secret_photo
+  shiv:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Shiv
+  signal_booster:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Signal_booster
+  sleep_aid:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Sleep_aid
+  spirit_tonic:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Spirit_tonic
+  stims:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Stims
+  toolkit:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Toolkit
+  water:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Water
+  wine_farm_map:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Wine_farm_map
+  work_boots:
+    category: default
+    description: Auto-generated placeholder
+    icon: img/ui/default_item.png
+    name: Work_boots

@@ -1,0 +1,1275 @@
+================================================================================
+                    STATE OF THE WORLD - 2056
+                    GAME REFERENCE DOCUMENT
+================================================================================
+
+This document provides a comprehensive overview of the game world for writers,
+designers, and developers. It consolidates all setting information into a
+single reference source.
+
+================================================================================
+                    TABLE OF CONTENTS
+================================================================================
+
+PART I:   THE GLOBAL CONTEXT - Three Spheres of Power
+PART II:  TECHNOLOGY IN 2056
+PART III: CLIMATE STATUS
+PART IV:  SPACE EXPLORATION
+PART V:   INTERNATIONAL ORGANIZATIONS
+PART VI:  REGIONAL STATUS
+PART VII: AFRICA - The Contested Zone
+PART VIII: SOUTH AFRICA - The Nation
+PART IX:  CAPE TOWN - The Mother City
+PART X:   DUNOON - The Primary Setting
+PART XI:  KEY CHARACTERS & FACTIONS
+PART XII: THEMES & STORY THREADS
+
+================================================================================
+                    PART I: THE GLOBAL CONTEXT
+                    THREE SPHERES OF POWER
+================================================================================
+
+THE NEW WORLD ORDER
+-------------------
+
+In 2056, the world has consolidated into three major spheres of influence.
+The old nation-state system has largely given way to bloc politics.
+
+
+╔═══════╗ ╔═══════╗ ╔═══════╗
+║   1   ║ ║   2   ║ ║   3   ║
+║       ║ ║       ║ ║       ║
+║  USA  ║ ║  EUR  ║ ║  CHI  ║
+║       ║ ║       ║ ║       ║
+═╩═══════╩═╩═══════╩═╩═══════╩═
+     ║         ║         ║
+     ║         ║         ║
+     ║         ║         ║
+[AFRICA - CONTESTED ZONE]
+
+
+--------------------------------------------------------------------------------
+SPHERE 1: THE UNITED STATES (Corporate Fascism)
+--------------------------------------------------------------------------------
+
+TERRITORY:
+- United States (original 50 states) - CORE
+- Canada (absorbed via economic pressure)
+- Mexico, Central America (absorbed after economic collapse)
+- South America (gradual assimilation - Brazil, Argentina, etc.)
+- United Kingdom ("Special relationship" became formal union)
+
+GOVERNMENT: Corporate Fascism
+- Corporations have voting rights
+- Politicians are essentially corporate appointees
+- Worker rights minimal
+- Surveillance pervasive
+- Media controlled by conglomerates
+- Elections are managed spectacles
+- Dissent suppressed through economic pressure
+
+CHARACTER:
+- Efficient but oppressive
+- Technology-driven surveillance state
+- Consumer culture on steroids
+- Military-industrial complex dominant
+- Extreme wealth inequality
+
+LIFE BY CLASS:
+- Corporate Elite: Unimaginable luxury, political power
+- Professional Class: Comfortable but precarious
+- Working Class: Survival mode, debt bondage
+- Underclass: Invisible, exploited, incarcerated
+
+
+--------------------------------------------------------------------------------
+SPHERE 2: EUROPE (Democratic Federation)
+--------------------------------------------------------------------------------
+
+TERRITORY:
+- Original EU member states (Germany, France, etc.) - CORE
+- Eastern Europe (Poland, Hungary, etc.)
+- Russia (absorbed after economic/political collapse)
+- Turkey (joined as bridge to Middle East)
+- Parts of Middle East (Lebanon, Israel/Palestine, Jordan)
+- Caucasus nations (Georgia, Armenia, Azerbaijan)
+
+GOVERNMENT: Democratic Federation
+- Multi-level governance (local, national, federal)
+- Strong bureaucracy, slow decisions
+- Progressive values but implementation struggles
+- Internal tensions between members
+- Germany-France axis dominant but contested
+
+CHARACTER:
+- Social democratic
+- Environmental focus
+- Aging population
+- Internally fractured
+- Nostalgic for past greatness
+- Strong but divided - "progress but slow progress"
+
+LIFE:
+- Politics: Democratic but slow, bureaucratic
+- Economy: Mixed - strong but aging
+- Society: Progressive but fractured
+- Technology: Advanced but regulated
+- Social safety nets: Robust but strained
+
+EUROPEAN DIVISIONS:
+- North vs South: Economic tensions
+- East vs West: Cultural/political differences
+- Old vs New EU: Power struggles
+- Secular vs Religious: Cultural conflicts
+- Pro vs Anti-immigration: Ongoing debate
+
+RUSSIA STATUS:
+- Absorbed after collapse
+- Vast territory, sparse population
+- Resource extraction zone
+- Moscow/St. Petersburg = European cities
+- Siberia = resource frontier
+- Some Russian nationalist resistance
+
+
+--------------------------------------------------------------------------------
+SPHERE 3: CHINA & ASIA
+--------------------------------------------------------------------------------
+
+CHINESE SPHERE:
+- China (core)
+- Most of Asia (Vietnam, Thailand, etc.)
+- Central Asia (Kazakhstan, etc.)
+- Parts of Southeast Asia
+
+CHINA GOVERNMENT:
+- Single-party state (evolved)
+- Meritocratic leadership
+- "Prosperity and Peace" motto
+
+CHINA CHARACTER:
+- Technologically advanced
+- Economically dominant in Asia
+- Soft power approach
+- Environmental turnaround (post-2040s)
+- Stability over chaos
+- Gets along with neighbors now
+- NOT aggressive militarily
+- Trades with all spheres
+
+
+ASIAN DEFENSE UNION (ADU) - INDEPENDENT:
+- Japan (technology leader)
+- Korea (unified peninsula)
+- Malaysia (manufacturing, resources)
+- Singapore (financial hub)
+- Australia (resources, Pacific anchor)
+- New Zealand (agriculture)
+
+ADU CHARACTER:
+- Defense pact (mutual protection)
+- Economic cooperation (free trade zone)
+- Democratic (all members)
+- Neutral (not aligned with US or Europe)
+- Friendly with China
+- Independent third force
+
+
+INDIA - INDEPENDENT:
+- Strong regional power
+- NOT a world player
+- Large population
+- Internal focus
+- Not aligned with any sphere
+
+
+--------------------------------------------------------------------------------
+THE COLD WAR: USA vs EUROPE
+--------------------------------------------------------------------------------
+
+PRIMARY CONFLICT:
+==================
+UNITED STATES (Corporate Fascism)
+         vs
+EUROPE (Democratic Federation)
+==================
+
+NATURE:
+- Ideological (capitalism vs social democracy)
+- Economic (trade, resources, markets)
+- Technological (AI, surveillance, space)
+- Diplomatic (alliances, influence)
+- Proxy conflicts (Africa, space, Arctic)
+
+NOT HOT WAR:
+- Nuclear deterrence still works
+- Economic interdependence
+- But tensions are constant
+
+COMPARISON:
+
+| Aspect       | USA                    | Europe                  |
+|--------------|------------------------|-------------------------|
+| Ideology     | Corporate fascism      | Social democracy        |
+| Economy      | Unfettered capitalism  | Mixed economy           |
+| Government   | Corporate-controlled   | Democratic federation   |
+| Speed        | Fast, decisive         | Slow, deliberative      |
+| Inequality   | Extreme                | Moderate                |
+| Environment  | Exploitation focus     | Sustainability focus    |
+| Surveillance | Pervasive              | Regulated               |
+| Rights       | Limited                | Protected               |
+| Efficiency   | High                   | Moderate                |
+
+CHINA'S ROLE:
+- Not party to US-Europe cold war
+- Trades with both sides
+- Benefits from their conflict
+- Offers alternative: prosperity without ideology
+- Soft power approach in Africa
+
+
+================================================================================
+                    PART II: TECHNOLOGY IN 2056
+================================================================================
+
+COMPUTING: THE WALL OF 2030
+---------------------------
+
+In 2030, computing advancement hit a wall. Moore's Law died. The exponential 
+growth that defined digital technology for decades simply... stopped.
+
+WHAT HAPPENED:
+- Physical limits of silicon reached
+- Quantum computing remained elusive
+- AI plateaued at "very capable" but not "superintelligent"
+- No breakthrough came to save it
+
+CONSEQUENCES:
+- No singularity
+- No AI gods
+- No digital utopia (or dystopia)
+- Technology became incremental again
+- The future felt smaller
+
+CURRENT STATE (2056):
+- AI is sophisticated but not revolutionary
+- Neural implants exist but are medical/consumer grade
+- Computing power plateaued at ~2030 levels
+- Efficiency improvements continued, not capability leaps
+- Surveillance tech is pervasive but not omniscient
+- Hacking is still possible - encryption still works
+
+TECHNOLOGY BY SPHERE:
+
+| Sphere   | Approach                                  |
+|----------|-------------------------------------------|
+| USA      | Pervasive surveillance, consumer tech    |
+| Europe   | Regulated, privacy-protecting, ethical   |
+| China    | Infrastructure, monitoring, efficiency   |
+
+NEURAL IMPLANTS:
+- Exist and are increasingly common
+- Medical uses: Paralysis treatment, PTSD therapy
+- Consumer uses: Memory enhancement, direct Net access
+- Controversial: Privacy concerns, corporate control
+- The wealthy have better access
+- "Tech Row" in Dunoon: Unlicensed implant modification
+
+THE NET:
+- Evolved internet, not replaced
+- Highly surveilled in US sphere
+- More open in EU sphere
+- China has its own separate network
+- VPN use criminalized in US sphere
+- Netrunners: Those who navigate outside controlled spaces
+
+IMPLICATIONS FOR DUNOON:
+- Tech repair is major informal economy
+- Hacking skills still valuable
+- Neural implant black market exists
+- The "wall" means 2056 tech is comprehensible
+- No magic AI solutions to problems
+
+
+================================================================================
+                    PART III: CLIMATE STATUS
+================================================================================
+
+GLOBAL STATUS: "AS BAD AS PREDICTED"
+-----------------------------------
+
+The climate predictions of the 2020s came true. Every warning was accurate.
+
+KEY METRICS:
+- Temperature rise: ~2°C achieved
+- Sea levels: Risen significantly
+- Extreme weather: Normalized
+- Equatorial regions: Experiencing lethal heat waves
+- Agricultural zones: Shifted, disrupted
+- Climate refugees: Hundreds of millions displaced
+- Water scarcity: Driving conflicts globally
+
+GLOBAL IMPACTS:
+- Coastal cities: Fighting retreat or building walls
+- Some regions: Uninhabitable due to heat
+- Food systems: Stressed, localized collapse
+- Mass migration: Climate refugees everywhere
+- Resource wars: Especially water
+
+CAPE TOWN / SOUTH AFRICA IMPLICATIONS:
+
+| Aspect              | Status                                    |
+|---------------------|-------------------------------------------|
+| Temperature         | Hotter, more extreme                      |
+| Water               | Ongoing drought cycles                    |
+| Sea level           | Bloubergstrand sea wall (2043)            |
+| Agriculture         | Wine farms struggling                     |
+| Migration           | Climate migrants in Dunoon population     |
+| Inequality          | Wealthy adapt, poor suffer most           |
+
+THE 2043 SEA WALL:
+- Built to protect Bloubergstrand's wealthy
+- Private funding, exclusive protection
+- Symbol of climate inequality
+- Dunoon: No such protection
+
+CLIMATE BY SPHERE:
+
+| Sphere   | Response                                  |
+|----------|-------------------------------------------|
+| USA      | Profit from crisis, fortified enclaves   |
+| Europe   | Genuine mitigation efforts, struggling   |
+| China    | Pragmatic adaptation, infrastructure     |
+
+EMOTIONAL LANDSCAPE:
+- Climate anxiety is universal
+- "We were warned" - collective guilt
+- Young generations feel betrayed
+- Some places are just... gone
+- No escape - space is dead too
+
+
+================================================================================
+                    PART IV: SPACE EXPLORATION
+================================================================================
+
+STATUS: NO PROGRESS
+-------------------
+
+By 2056, humanity's presence in space is essentially unchanged from 2024.
+The grand dreams of Mars colonization, moon bases, and space tourism 
+never materialized.
+
+WHAT DIDN'T HAPPEN:
+- Moon: No colonies, no mining, no return missions
+- Mars: Still untouched by humans
+- Space tourism: Never materialized
+- Elon's dreams: Died
+
+WHAT EXISTS:
+- Satellites: Functional for communications, surveillance, GPS
+- Space stations: Minimal - aging ISS successor at best
+- Orbital infrastructure: Basic, unmaintained
+
+WHY NO PROGRESS:
+- Climate crisis consumed resources and attention
+- US-EU cold war diverted budgets to military
+- Computing hit a wall in 2030 - no AI to help
+- Corporate focus stayed Earth-bound
+- No unified global effort
+- The rich decided to fortify Earth instead of escape it
+
+IMPLICATIONS:
+- No "escape hatch" for humanity
+- We're stuck on this warming planet
+- The claustrophobia is real
+- Space is just... dead. Another broken promise.
+
+FOR DUNOON RESIDENTS:
+- Space is irrelevant - a rich person's fantasy
+- They have bigger problems than dreaming of Mars
+- The stars are just stars, not destinations
+- No one looks up anymore
+
+
+================================================================================
+                    PART V: INTERNATIONAL ORGANIZATIONS
+================================================================================
+
+THE OLD ORDER: DEAD OR HOLLOWED OUT
+-----------------------------------
+
+| Organization | Status                                                     |
+|--------------|------------------------------------------------------------|
+| UN           | Technically exists, utterly powerless. A debate club where |
+|              | sphere proxies argue. No enforcement ability.              |
+| NATO         | Dead. US kicked out in 2020s, replaced by EU United        |
+|              | Armed Forces.                                              |
+| IMF/World Bank| US corporate sphere puppets. Tools of economic control.    |
+| WHO          | Contested, underfunded, ignored by spheres.                |
+| BRICS        | Dissolved. Russia→EU, Brazil→US, India independent, South  |
+|              | Africa contested. Only China remains.                      |
+
+AFRICAN UNION:
+- Exists on paper only
+- No real power
+- Member states controlled remotely by sphere interests
+- Forum for proxy conflicts, not unity
+
+
+NEW / SPHERE-SPECIFIC ORGANIZATIONS:
+------------------------------------
+
+| Bloc                        | Sphere | Character                    |
+|-----------------------------|--------|------------------------------|
+| Americas Trade Zone         | US     | Corporate extraction         |
+| European Federation         | EU     | Democratic cooperation       |
+| Belt & Road Initiative 2.0  | China  | Infrastructure influence     |
+| Corporate Security Alliance | US     | Private military coordination|
+
+
+UNDERGROUND NETWORKS:
+--------------------
+- VPN users / privacy advocates (criminalized in US sphere)
+- Climate refugee networks
+- Netrunner collectives (like Dunoon's alleged group)
+- Resistance movements in US sphere
+
+
+NEUTRAL GROUNDS (VERY FEW):
+---------------------------
+- Singapore: ADU member, deals with everyone, financial hub
+- Switzerland: Somehow still neutral, banking secrecy dead though
+- Pacific microstates: Too small to matter, left alone
+
+THEME: No truly neutral international spaces remain. Everything is 
+sphere-aligned or contested. International law is whatever the dominant 
+sphere says it is.
+
+
+================================================================================
+                    PART VI: REGIONAL STATUS
+================================================================================
+
+LATIN AMERICA - US VASSAL
+-------------------------
+- Absorbed during EU's Russia/Ukraine focus period
+- Status: Vassal states to US corporate sphere
+- Governance: Surface-level local governments, real power = US corporate interests
+- Economy: Resource extraction continues, inequality entrenched
+- Resistance: Exists but suppressed
+- THE TRAGEDY: They wanted EU alignment, got US absorption instead
+
+
+MIDDLE EAST - THE POWDER KEG
+----------------------------
+- Status: "A mess"
+- All three spheres have hands in it:
+  - US: Corporate interests, military presence
+  - EU: Influence from absorbed Turkey/Middle Eastern EU members
+  - China: Trade deals, infrastructure investment
+- Current state: "Sort of nice" - relative stability, but fragile
+- Reality: Ready to burst into war at any moment
+- Functions like Africa: Contested proxy zone
+- No sphere fully controls it
+- All spheres fear losing it to rivals
+- A single spark could ignite everything
+
+
+UNITED KINGDOM - DIMINISHED TERRITORY
+-------------------------------------
+
+THE ARC:
+
+  2016: Brexit begins → "Taking back control"
+           ↓
+  2025: US turns on EU, UK aligns with US
+           ↓
+  2030s: Economic decline, US dependence grows
+           ↓
+       "Like Puerto Rico" - territory status, no representation
+           ↓
+  2040s-50s: Finally granted representation
+           ↓
+  2056: Diminished US territory, former shell of a nation
+
+"A LONG STRING OF BAD DECISIONS":
+- Brexit was just the first domino
+- Every choice led to more US dependence
+- Sovereignty traded away piece by piece
+- THE IRONY: Left EU for independence, lost all of it
+
+STATUS IN 2056:
+
+| Aspect       | Status                                    |
+|--------------|-------------------------------------------|
+| Sovereignty  | Gone. US territory.                       |
+| Government   | US state/territory government             |
+| Monarchy     | Probably ceremonial, likely abolished     |
+| Scotland     | Likely broke away to EU years ago         |
+| Northern Ireland | Likely rejoined Ireland/EU            |
+| Wales        | Still in rump UK                          |
+| London       | Former glory, now just another US city    |
+| Military     | Absorbed into US forces                   |
+| Currency     | US dollars                                |
+| NHS          | Privatized, corporate healthcare          |
+
+EMOTIONAL RESONANCE:
+- UK citizens as cautionary tale
+- British refugees who fled to EU
+- Old British pride turned to shame
+- Some still in denial, others bitter
+- A nation that chose its own irrelevance
+
+
+OTHER REGIONS:
+--------------
+
+SOUTHEAST ASIA:
+- China-aligned or ADU members
+- Varies by country
+
+CENTRAL ASIA:
+- Split between EU and China influence
+
+CARIBBEAN:
+- US absorption or resistance movements
+
+PACIFIC ISLANDS:
+- ADU influence or drowning from sea rise
+- Many uninhabitable
+
+ANTARCTICA:
+- Resource war zone or dead zone
+- International treaties collapsed
+
+
+================================================================================
+                    PART VII: AFRICA
+                    THE CONTESTED ZONE
+================================================================================
+
+STATUS:
+- NOT unified
+- NOT independent power
+- CONTESTED zone between spheres
+- Fighting ground for resources
+- Neutral in name only
+
+THE PRIZE:
+- Mineral resources (cobalt, rare earths)
+- Oil and gas
+- Agricultural land
+- Young population (labor)
+- Strategic positioning
+
+THE PLAYERS:
+- USA: Corporate extraction, military bases
+- Europe: Trade deals, development projects
+- China: Infrastructure, soft power
+
+REGIONAL INFLUENCE:
+
+| Region         | Dominant Influence | Notes                        |
+|----------------|-------------------|------------------------------|
+| North Africa   | Europe            | Historical ties, proximity   |
+| West Africa    | Contested         | US corporate vs EU vs China  |
+| East Africa    | China             | Belt and Road legacy         |
+| Central Africa | Contested         | Resource extraction zone     |
+| Southern Africa| Contested         | All three spheres compete    |
+
+PROXY CONFLICTS:
+- Civil wars backed by different spheres
+- Coup attempts and counter-coups
+- Economic warfare
+- Information/disinformation campaigns
+- Resource extraction deals
+- Military "advisors" and bases
+
+POPULATION: ~2.5 billion (2056)
+
+
+================================================================================
+                    PART VIII: SOUTH AFRICA
+                    THE NATION
+================================================================================
+
+QUICK FACTS:
+- Official Name: Republic of South Africa
+- Population: ~63 million (2024 baseline)
+- Area: 1,221,037 km²
+- Capitals: 3 (Pretoria, Cape Town, Bloemfontein)
+- Languages: 12 official
+- Currency: Rand (ZAR)
+- Largest City: Johannesburg
+
+OFFICIAL STATUS: Neutral / Non-aligned
+
+REALITY:
+- Caught between all three spheres
+- Internal political divisions
+- Resources coveted by all
+- Strategic location (Cape of Good Hope)
+
+INFLUENCES:
+- US: Corporate interests, mining
+- Europe: Historical ties, trade
+- China: Infrastructure, investment
+
+FACTIONS & BACKING:
+
+| Faction             | Backed By   | Ideology              |
+|---------------------|-------------|-----------------------|
+| Business Elite      | USA         | Corporate capitalism  |
+| Democratic Reformers| Europe      | Social democracy      |
+| Development Coalition| China      | Pragmatic development |
+| Nationalists        | None        | True non-alignment    |
+
+KEY RESOURCES:
+- Minerals (gold, platinum, diamonds, rare earths)
+- Agriculture (wine, fruit, maize)
+- Manufacturing (automotive)
+- Tourism
+- Strategic ports
+
+CHALLENGES:
+- Inequality (among highest in world)
+- Unemployment (~30%, youth ~50%)
+- Crime (high rates, especially violent)
+- Corruption
+- Energy (load shedding history)
+- Water (drought, infrastructure)
+- HIV/AIDS
+- Education disparities
+- Housing backlog
+
+THE NINE PROVINCES:
+
+| # | Province        | Pop (M) | Capital          |
+|---|-----------------|---------|------------------|
+| 1 | Gauteng         | 15.1    | Johannesburg     |
+| 2 | KwaZulu-Natal   | 11.5    | Pietermaritzburg |
+| 3 | Western Cape    | 7.0     | Cape Town        |
+| 4 | Eastern Cape    | 6.7     | Bhisho           |
+| 5 | Limpopo         | 5.9     | Polokwane        |
+| 6 | Mpumalanga      | 4.7     | Nelspruit        |
+| 7 | North West      | 4.1     | Mahikeng         |
+| 8 | Free State      | 2.8     | Bloemfontein     |
+| 9 | Northern Cape   | 1.4     | Kimberley        |
+
+MAJOR CITIES:
+
+| City         | Pop   | Character                              |
+|--------------|-------|----------------------------------------|
+| Johannesburg | 5.6M  | Economic hub, gold, finance, Soweto    |
+| Cape Town    | 4.6M  | Legislative, tourism, Table Mountain   |
+| Durban       | 4.2M  | Port, Indian culture, beaches          |
+| Pretoria     | 2.9M  | Administrative capital, Afrikaner      |
+| Gqeberha     | 1.2M  | Automotive, port, Eastern Cape         |
+
+DEMOGRAPHICS:
+- Black African: ~81%
+- Coloured: ~9%
+- White: ~8%
+- Indian/Asian: ~2%
+
+LANGUAGES:
+- Zulu: 25%
+- Xhosa: 17%
+- Afrikaans: 13%
+- English: 10%
+- Others: 35%
+
+
+================================================================================
+                    PART IX: CAPE TOWN
+                    THE MOTHER CITY
+================================================================================
+
+QUICK FACTS:
+- Population: 4.6 million (metro)
+- Area: 2,461 km²
+- Founded: 6 April 1652
+- Province: Western Cape
+- Role: Legislative capital of South Africa
+- Nickname: "The Mother City"
+
+REGIONS:
+
+1. CITY BOWL (CBD)
+   - Parliament, business, historic
+   - Table Mountain backdrop
+
+2. ATLANTIC SEABOARD
+   - Clifton, Camps Bay, Sea Point
+   - WEALTHY, beachfront, white population
+
+3. SOUTHERN SUBURBS
+   - Rondebosch, Claremont, Wynberg
+   - Middle class, leafy, universities
+
+4. NORTHERN SUBURBS
+   - Bellville, Durbanville
+   - Growing, Afrikaans, middle class
+
+5. CAPE FLATS (TOWNSHIPS)
+   - Khayelitsha, Langa, Gugulethu, Nyanga
+   - Working class, Black/Coloured
+
+6. WEST COAST
+   - Milnerton, Table View, DUNOON
+   - Growing, mixed income
+
+7. SOUTH PENINSULA
+   - Muizenberg, Fish Hoek, Simon's Town
+   - Coastal, relaxed
+
+THE INEQUALITY MAP:
+
+WEALTHY CAPE TOWN          |  POOR CAPE TOWN
+Atlantic Seaboard          |  Cape Flats
+- Clifton, Camps Bay       |  - Khayelitsha, Nyanga
+- Multi-million rand homes |  - Shacks, RDP houses
+- Private cars, Uber       |  - Minibus taxis
+- Private schools          |  - Under-resourced schools
+- Private healthcare       |  - Overcrowded clinics
+- Low crime areas          |  - High crime areas
+- White/wealthy majority   |  - Black/Coloured majority
+- Ocean views, mountain    |  - Sandy flats, heat
+
+DISTANCE: ~20-30 km
+WORLDS APART: Everything
+
+GINI COEFFICIENT: ~0.67 (extremely high)
+Dunoon to Camps Bay: 15 km distance, economic chasm
+
+MAJOR TOWNSHIPS:
+
+| Township       | Population | Character                        |
+|----------------|------------|----------------------------------|
+| Khayelitsha    | ~400,000   | Largest, newest (1983)           |
+| Nyanga         | ~58,000    | Oldest Black township, high crime|
+| Langa          | ~52,000    | Oldest (1927), cultural tourism  |
+| Gugulethu      | ~98,000    | Established 1960s, struggle history|
+| Mitchells Plain| ~300,000   | Coloured township, largest       |
+| Manenberg      | ~60,000    | Coloured area, gang culture      |
+| Dunoon         | ~847,000   | Mixed, corporate integration     |
+
+DEMOGRAPHICS:
+- Black African: 45.7%
+- Coloured: 35.0%
+- White: 17.6%
+- Indian/Asian: 1.6%
+
+NOTE: Most evenly divided city in SA, BUT spatially segregated by race
+
+
+================================================================================
+                    PART X: DUNOON
+                    THE PRIMARY SETTING
+================================================================================
+
+NETPEDIA ENTRY SUMMARY (Last updated: 15 March 2056)
+----------------------------------------------------
+
+QUICK FACTS:
+- Location: Blouberg region, Cape Town
+- Coordinates: 33°49'08"S 18°32'24"E
+- Type: Township / High-density urban area
+- Population (2054 Census): 847,000
+- True estimate: May exceed 1 million
+- Original Area: 0.99 km² (1996)
+- Current Area: 4.2 km² (expanded)
+- Density: 201,667/km² (extreme)
+- Postal Code: 7441
+
+GEOGRAPHIC BORDERS:
+- NORTH: Potsdam Road and Site 5 informal settlement
+- EAST: Killarney Industrial Zone
+- SOUTH: Joe Slovo Park
+- WEST: N7 National Route (now A27 Hyperway)
+
+SECTORS:
+- Sector 1: "Old Dunoon" - original area
+- Sectors 2-7: Expansion areas toward Atlantic coastline
+
+HISTORY:
+
+1996: First erf surveyed as formal housing project
+2011: Population ~31,133 in 11,496 households
+2020s: Expansion Crisis - population swells to ~400,000 by 2035
+2024: Classroom construction project stalls (symbol of infrastructure failures)
+2028: Site 5 merges with Dunoon proper
+2031: "Killarney Compact" - racing complex converted to industrial use
+2034: First corporate security presence (Aries Corporation)
+2038: Day hospital expansion includes neural trauma ward
+2040s: Corporate Integration begins
+2042: Corporate Integration Act - Dunoon becomes "Managed Development Zone"
+2044: Dunoon Neural Health Clinic established
+2048: Dunoon Community College opens
+2049: Dunoon Tram Line opens
+2051: Beachfront Learning Center (Sector 7)
+2052: "Zero Zone" designation - semi-autonomous status
+2056: PRESENT DAY
+
+DEMOGRAPHICS (2054):
+
+ETHNIC:
+- Black African: 87.2%
+- Mixed Heritage (Coloured): 6.8%
+- Indian/Asian: 0.3%
+- White: 0.1%
+- Other/Undeclared: 5.6%
+
+LANGUAGE:
+- IsiXhosa: 52.3% (declining due to migrant diversity)
+- English: 28.7% (increasing as lingua franca)
+- Afrikaans: 5.2%
+- Sotho group: 3.1%
+- West African languages: 4.8%
+- Shona/Chewa/Tsonga: 3.4%
+- Dunoon Slang (pidgin): 61% (common second language)
+
+ORIGINS:
+~42% of residents born outside South Africa
+Significant communities from: Malawi, Zimbabwe, Nigeria, DRC, Mozambique
+
+GOVERNANCE:
+
+OFFICIAL:
+- Cape Town Metro Police: Minimal presence at formal entry points
+- Corporate Security (AriesCorp): Primary law enforcement in practice
+- Western Cape Provincial Government: Limited oversight role
+
+COMMUNITY:
+- Sector Community Councils: Neighborhood-level dispute resolution
+- Street Committees: Informal organization and safety
+- Civil Society Groups: Women's organizations, youth groups
+
+INFORMAL POWER:
+- Criminal organizations in certain sectors
+- Community defense groups
+- The Netrunner Collective (alleged hacker network)
+
+2052 "ZERO ZONE" STATUS:
+- Semi-autonomous designation
+- Controversial - critics call it "corporate colonization"
+- Supporters point to improved infrastructure
+
+ECONOMY:
+
+FORMAL EMPLOYMENT: 24%
+- Industrial work (Killarney Industrial Zone)
+- Service sector (wine farm tourism)
+- Construction and maintenance
+- Healthcare and education
+
+INFORMAL ECONOMY: 76%
+- Technology repair and modification (largest informal tech sector in Western Cape)
+- Street vending and food services
+- Unlicensed medical services
+- Data processing and Net operations
+- Recycling and salvage
+- Security services (informal)
+
+CURRENCY IN USE:
+- South African Rand (official)
+- AriesCorp Credits (corporate scrip)
+- Various cryptocurrencies
+- Barter and favor-trading
+
+EDUCATION:
+
+PRIMARY SCHOOLS (7):
+- Dunoon Primary School (founded 1990s) - Sector 1
+- Sophakama Primary School - Sector 1
+- Silverleaf Primary School - Sector 1
+- Potsdam Primary Academy (2039) - Sector 3
+- Killarney Technical Primary (2044) - Sector 2
+- Little Lagos Community School (2047) - Sector 4
+- Beachfront Learning Center (2051) - Sector 7
+
+SECONDARY:
+- Inkwenkwezi High School (original) - Sector 1
+  Enrollment: 4,200 learners (2054)
+  Average class size: 52 students
+- Dunoon Technical Institute (2042) - Sector 5
+  Focus: Technology, engineering, Net skills
+  Corporate-sponsored curriculum
+
+HIGHER:
+- Dunoon Community College (2048) - Sector 2
+  Vocational certifications and basic degrees
+
+NOTE: ~35% of learners travel to schools outside township
+
+HEALTH:
+
+FACILITIES:
+- Dunoon Community Hospital (expanded 2038, 2048) - Sector 1
+- Dunoon Neural Health Clinic (2044) - Sector 5 (CONTROVERSIAL)
+- Sector Clinics (4 locations)
+
+UNLICENSED MEDICINE:
+~40% of residents rely partially on unlicensed services
+"Tech Row" (Sector 5) known for:
+- Implant repair and modification
+- Unlicensed pharmaceuticals
+- Traditional medicine
+- "Back alley" medical procedures
+
+TRANSPORT:
+
+- Minibus taxis: Dominant (~60% of trips)
+- A27 Hyperway (formerly N7): Connection to Cape Town CBD
+- Dunoon Tram Line (opened 2049): Metropolitan rail connection
+- Informal motorcycle taxis
+- Corporate shuttle buses (employees)
+
+NOTABLE LOCATIONS:
+
+- Mama Nomi's Stall (Sector 1): Historic food vendor, community institution
+- The Net Cafe (Sector 5): Largest public Net access point
+- Tango's Repair Shop (Sector 5): Well-known technology service
+- Inkwenkwezi High School: Symbol of community perseverance
+- The Herbalist (Sector 4): Traditional medicine, 30+ years operating
+- Abandoned Lot (Sector 6): Informal gathering place
+- Dunoon Beach (Sector 7): Rocky shoreline, fishing and recreation
+
+SURROUNDING AREAS:
+
+TABLE VIEW:
+- Distance: ~2 km
+- Population: ~127,000
+- Character: Middle/upper-middle class suburb
+- Role: "Interface" zone between Dunoon and broader economy
+- Features: Beach, MyCiTi Transit Hub, Police Station
+- Dynamics: Uneasy relationship with Dunoon, many Dunoon workers employed here
+
+BLOUBERGSTRAND:
+- Distance: ~5 km
+- Character: Ultra-wealthy, exclusive residential zone
+- Features: Sea Wall (2043), "Blue Wall" security, yacht club
+- Access: Restricted - residents, guests, approved workers only
+- Significance: Represents extreme wealth inequality
+
+JOE SLOVO PARK:
+- Adjacent to Dunoon
+- Population: ~45,000
+- Character: Working class, formal housing + informal additions
+- Role: "Buffer zone" between Dunoon and affluent areas
+- Status: Better services than Dunoon, but deteriorating
+
+KILLARNEY INDUSTRIAL ZONE:
+- Location: East of Dunoon
+- Formerly: Killarney Motor Racing Complex (converted 2031)
+- Employment: 8,000-12,000 workers
+- Facilities: Warehousing, light manufacturing, research facilities
+- CONTROVERSY: Rumored unethical neural implant research
+
+CONTROVERSIES:
+
+1. XENOPHOBIC VIOLENCE
+   - History: 2008, 2015, 2019, 2022 incidents
+   - Current: Corporate security suppresses open violence
+   - Reality: Tensions between local and foreign residents persist
+
+2. PROJECT LAZARUS ALLEGATIONS
+   - Since 2048: Rumors of unethical neural implant experimentation
+   - Aries Corporation denies all allegations
+   - Independent investigation limited by corporate security
+
+3. ZERO ZONE STATUS
+   - Critics: "Corporate colonization"
+   - Supporters: Improved infrastructure and services
+
+4. DISAPPEARANCES
+   - Unconfirmed reports of elevated disappearance rates
+   - Particularly: Young people with technical skills
+   - Official explanation: Migration
+   - Alternative theories: Persist
+
+
+================================================================================
+                    PART XI: KEY CHARACTERS & FACTIONS
+================================================================================
+
+DUNOON CHARACTER ARCHETYPES:
+---------------------------
+
+THE SPAZA SHOP OWNER
+Name: Mam' Nocingo
+Age: 52
+Origin: Eastern Cape (Transkei)
+Languages: Xhosa, Afrikaans, English
+Background: Came to Cape Town in 1990s, built up from vegetable stall
+Personality: Resourceful, knows everyone, community hub
+Story Role: Local knowledge, economic perspective, bridge old/new
+
+THE MINIBUS TAXI DRIVER
+Name: "Bra Solly" Solomzi
+Age: 38
+Origin: Born in Cape Town (parents from EC)
+Languages: Xhosa, Afrikaans, English, Tsotsitaal
+Background: Started as taxi assistant, now owns taxi
+Personality: Street-smart, connected, knows gossip
+Story Role: Transport, street-level perspective, possible underworld links
+
+THE YOUNG ACTIVIST
+Name: Lihle Mbinda
+Age: 24
+Origin: Born in Dunoon
+Languages: Xhosa, English, Afrikaans
+Background: First generation Dunoon-born, university student
+Personality: Passionate, frustrated, connected to global movements
+Story Role: Youth perspective, political awakening, future of Dunoon
+
+THE ELDER
+Name: Tata Mthembu
+Age: 74
+Origin: Eastern Cape (Transkei)
+Languages: Xhosa, some Afrikaans
+Background: Came in 1970s, lived through apartheid, retired factory worker
+Personality: Wise, tells stories, bridge to traditional culture
+Story Role: Historical memory, cultural knowledge, generational conflict
+
+THE COMMUTER
+Name: Nosipho Dlamini
+Age: 32
+Origin: Eastern Cape (came as child)
+Languages: Xhosa, English, Afrikaans
+Background: Domestic worker in wealthy suburbs, single mother
+Personality: Resilient, invisible to wealthy, dreams for children
+Story Role: Class contrast, domestic worker reality, inequality embodied
+
+MAJOR FACTIONS:
+--------------
+
+ARIES CORPORATION:
+- Type: Mega-corporation
+- Origin: US-aligned
+- Presence: Primary corporate power in Dunoon
+- Interests: Labor, resources, research facilities
+- Security: Private security forces
+- Controversy: Project Lazarus allegations
+- Currency: Issues "AriesCorp Credits" (corporate scrip)
+
+CORPORATE SECURITY:
+- Employer: Aries Corporation
+- Role: De facto law enforcement in Dunoon
+- Character: Professional but not accountable to residents
+- Reputation: Suppresses violence but serves corporate interests
+
+SECTOR COMMUNITY COUNCILS:
+- Type: Neighborhood governance
+- Role: Dispute resolution, local organization
+- Power: Limited but respected
+- Relationship: Uneasy coexistence with corporate authority
+
+THE NETRUNNER COLLECTIVE:
+- Type: Alleged hacker network
+- Status: Unconfirmed
+- Reputation: Folk heroes or criminals (depending on who you ask)
+- Activities: Unknown but rumored to be significant
+
+CRIMINAL ORGANIZATIONS:
+- Presence: Certain sectors
+- Activities: Drugs, smuggling, protection rackets
+- Relationship: Complex with community and corporate security
+
+COMMUNITY DEFENSE GROUPS:
+- Type: Informal security
+- Role: Protection where official security fails
+- Character: Community-based, variable quality
+
+CIVIL SOCIETY:
+- Women's organizations
+- Youth groups
+- Religious organizations
+- Educational advocacy groups
+
+
+================================================================================
+                    PART XII: THEMES & STORY THREADS
+================================================================================
+
+CORE THEMES:
+-----------
+
+1. INEQUALITY
+   - Dunoon vs. Atlantic Seaboard: 15km apart, worlds apart
+   - The "two Capetowns"
+   - Who benefits from progress?
+   - Class, race, space intertwined
+
+2. COMMUNITY VS. DISPLACEMENT
+   - Gentrification pressure
+   - Who belongs in Dunoon in 2056?
+   - Community resilience vs. external forces
+   - Home and belonging
+
+3. TRADITION VS. MODERNITY
+   - Xhosa traditions in urban setting
+   - Old generation vs. youth
+   - Eastern Cape roots vs. Cape Town life
+   - Cultural preservation
+
+4. THE SPHERES' SHADOW
+   - US corporate influence vs European democracy vs Chinese investment
+   - Who "owns" South Africa's future?
+   - Neocolonialism in new forms
+   - Agency vs. dependency
+
+5. TECHNOLOGY DIVIDE
+   - Who has access to 2056 technology?
+   - Surveillance and control
+   - Digital inclusion/exclusion
+   - Platform economy and precarity
+
+6. CLIMATE ADAPTATION
+   - Water security
+   - Heat, weather, housing
+   - Community resilience
+   - Who suffers most?
+
+7. MIGRATION AND IDENTITY
+   - Eastern Cape to Cape Town journey
+   - Being "from" somewhere vs. "of" somewhere
+   - New arrivals vs. established residents
+   - Xenophobia and solidarity
+
+POTENTIAL STORY THREADS:
+----------------------
+
+| Thread              | Description                              |
+|---------------------|------------------------------------------|
+| Housing struggle    | Fight for decent shelter                 |
+| Job precarity       | Gig economy, unemployment                |
+| Youth dreams        | Education, escape, return                |
+| Elder wisdom        | Memory, tradition, guidance              |
+| Crime survival      | Choices, consequences, cycles            |
+| Political awakening | Protest, organizing, change              |
+| Tech disruption     | New opportunities, new divides           |
+| Climate crisis      | Adaptation, resilience                   |
+| Sphere influence    | US/EU/China competing for loyalty        |
+| Corporate exploitation| Resource extraction, labor             |
+| Project Lazarus     | Neural implant conspiracy                |
+| Netrunner mystery   | Hacker collective activities             |
+| Xenophobic tension  | Foreign vs. local resident conflicts     |
+| Disappearances      | Missing youth with tech skills           |
+
+TONE GUIDANCE:
+-------------
+
+CAPTURE:
+- Community warmth and solidarity
+- Humor and resilience
+- Life amid difficulty
+- Hope and ambition
+- Cultural richness
+- Complexity of choices
+- Global forces, local lives
+
+AVOID:
+- Poverty tourism / voyeurism
+- One-dimensional suffering
+- Savior narratives
+- Erasure of agency
+- Stereotypes without depth
+- Simple answers to complex problems
+
+
+================================================================================
+                    QUICK REFERENCE TABLES
+================================================================================
+
+POPULATION REFERENCE:
+--------------------
+| Location           | Population   |
+|--------------------|--------------|
+| Dunoon             | ~847,000     |
+| Table View         | ~127,000     |
+| Joe Slovo Park     | ~45,000      |
+| Cape Town (metro)  | 4.6 million  |
+| Western Cape       | 7.0 million  |
+| South Africa       | 63 million   |
+| Africa             | ~2.5 billion |
+| World              | ~10 billion  |
+
+SPHERE POPULATIONS:
+------------------
+| Sphere              | Population | Territory                    |
+|---------------------|------------|------------------------------|
+| USA (Americas)      | ~1.2 billion| Americas + UK               |
+| Europe              | ~800 million| Europe + Russia + Turkey    |
+| China + Sphere      | ~2 billion | China + Central/Southeast Asia|
+| ADU                 | ~200 million| Japan, Korea, Aus, NZ, etc. |
+| India               | ~1.6 billion| Independent                 |
+| Africa              | ~2.5 billion| Contested zone              |
+
+DISTANCE REFERENCE (from Dunoon):
+--------------------------------
+| To:                | Distance |
+|--------------------|----------|
+| Table View center  | ~2 km    |
+| Joe Slovo Park     | Adjacent |
+| Milnerton          | ~5 km    |
+| Bloubergstrand     | ~5 km    |
+| Killarney Industrial| Adjacent|
+| Cape Town CBD      | ~15 km   |
+| Camps Bay (wealthy)| ~20 km   |
+| Khayelitsha        | ~30 km   |
+| Stellenbosch       | ~40 km   |
+| Cape Town Airport  | ~20 km   |
+
+LANGUAGE QUICK REFERENCE:
+------------------------
+COMMON XHOSA:
+- Molo: Hello (singular)
+- Molweni: Hello (plural)
+- Unjani?: How are you?
+- Ndiyaphila: I am fine
+- Enkosi: Thank you
+- Ewe: Yes
+- Hayi: No
+
+COMMON AFRIKAANS:
+- Hallo: Hello
+- Hoe gaan dit?: How are you?
+- Baie dankie: Thank you very much
+- Ja / Nee: Yes / No
+- Totsiens: Goodbye
+
+TOWNSHIP SLANG (TSOTSITAAL):
+- Bra: Brother, friend
+- Sisi: Sister
+- Tata: Father, elder man
+- Mama: Mother, elder woman
+- Spaza: Informal shop
+- Shebeen: Informal bar
+- Kota: Quarter bread with filling
+- Now now: Soon
+- Just now: Later
+
+
+================================================================================
+                    DOCUMENT END
+================================================================================
+
+VERSION: 2.0
+DATE: 2056 Game Setting
+LAST UPDATED: With Technology, Climate, Space, International Organizations,
+              Regional Updates, and UK Status
+
+This document consolidates information from:
+- MASTER_REFERENCE_2056.md
+- dunoon_wiki.txt (Netpedia)
+- dunoon_area_wiki.txt (Netpedia)
+- cape_town_townships_wiki.txt
+- Various location wiki files
+- Worldbuilding discussions
+
+================================================================================
+                    STATE OF THE WORLD - 2056
+                    DUNOON | CAPE TOWN | SOUTH AFRICA | THE WORLD
+================================================================================
