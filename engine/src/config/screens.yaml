@@ -10,7 +10,7 @@ screens:
   credits_screen:
     background: img/backgrounds/curtain.webp
   default:
-    background: img/backgrounds/curtain.webp
+    background: img/backgrounds/dunoon_township_day.png
   digital_void:
     background: img/backgrounds/curtain.webp
   game:
@@ -30,7 +30,7 @@ screens:
       - button_wine_farm
       - button_beach
   generic_black:
-    background: img/backgrounds/curtain.webp
+    background: img/backgrounds/dunoon_township_day.png
   mama_nomi_exterior:
     background: img/backgrounds/mama_nomi.webp
   market:
@@ -42,11 +42,11 @@ screens:
   net_cafe:
     background: img/backgrounds/net_cafe.webp
   newScreen:
-    background: img/backgrounds/curtain.webp
+    background: img/backgrounds/dunoon_township_day.png
   shack_exterior:
-    background: img/backgrounds/shack_exterior.webp
+    background: img/backgrounds/dunoon_township_day.png
   shack_interior:
-    background: img/backgrounds/shack_interior.webp
+    background: img/backgrounds/dunoon_township_day.png
   sunset:
     background: img/backgrounds/curtain.webp
   sunset_perfect:
@@ -54,7 +54,7 @@ screens:
   tango_exterior:
     background: img/backgrounds/tango_shop.webp
   title_screen:
-    background: img/backgrounds/curtain.webp
+    background: img/backgrounds/dunoon_township_day.png
   transition:
     background: img/backgrounds/transition.webp
   wine_farm:

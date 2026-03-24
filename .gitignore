@@ -1,0 +1,25 @@
+# Node/Narrat
+node_modules/
+dist/
+build/
+out/
+out-steam/
+web_modules/
+.build/
+*.log
+.DS_Store
+
+# Engine temporary files
+engine/public/img/backgrounds/*~
+engine/public/img/backgrounds/dunoon_township_day.png
+engine/public/img/backgrounds/dunoon_township_day_16_9.png
+engine/public/img/backgrounds/dunoon_township_day_4_3.png
+
+# Backups and generated content
+backup/
+generated_art/
+
+# Other junk
+*.pyc
+__pycache__/
+.env

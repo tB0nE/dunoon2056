@@ -3,16 +3,16 @@ baseDataPath: data/
 dialogPanel:
   allowHistoryToggling: true
   animateText: true
-  bottomOffset: 50
-  height: 200
+  bottomOffset: 0
+  height: 1080
   hideDuringTransition: true
   historyLength: 200
-  overlayMode: true
-  rightOffset: 100
+  overlayMode: false
+  rightOffset: 0
   showAfterScriptEnd: false
   textSpeed: 30
   timeBetweenLines: 100
-  width: 475
+  width: 360
 gameTitle: Dunoon 2056
 graphics:
   allowFullscreen: true
@@ -27,8 +27,8 @@ interactionTags:
     onlyInteractOutsideOfScripts: true
 layout:
   backgrounds:
-    height: 720
-    width: 1280
+    height: 1080
+    width: 1560
   dialogBottomPadding: 70
   mobileDialogHeightPercentage: 60
   portraits:
